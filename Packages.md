@@ -14,8 +14,11 @@ Node - NPM - https://www.npmjs.com/package/node2-blockly
 
 Create a site that has the following URLS
 <something here>/basic/add/x/y => returns x+y
+
 <something here>/basic/substract/x/y => returns x -y
+
 <something here>/advanced/multiplication/x/y => returns x *y
+
 <something here>/advanced/divice/x/y => returns x / y
 
 ### Add a swagger generator
