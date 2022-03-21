@@ -6,6 +6,7 @@ C# - .NET Core 5-6 - https://www.nuget.org/packages/NetCore2Blockly/
 
 Node - NPM - https://www.npmjs.com/package/node2-blockly
 
+I need the same idea of packages as for https://treblle.com/how-it-works/laravel
 
 # For a new language
 
