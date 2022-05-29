@@ -1,11 +1,12 @@
 ## Docker Blockly Automation Extension
-[[/imgs/LogoBADocker.png|logo]]
+
+[[/imgs/logoBADocker.png|logo]]
 
 
 ## Fast use 
 After you install the extension you please press Load Blocks to load the demos
 
-[[/imgs/DockerExtension/LoadBLocks.png|logo]]
+[[/imgs/DockerExtension/LoadBlocks.png|demos]]
 
 For example you can "start stopped container" and you will see
 
