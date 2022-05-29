@@ -4,7 +4,16 @@
 
 
 ## Fast use 
-After you install the extension you please press Load Blocks to load the demos
+After you install
+
+
+
+
+docker extension install ignatandrei/blockly-automation:0.0.1
+
+
+
+the extension you please press Load Blocks to load the demos
 
 [[/imgs/DockerExtension/LoadBlocks.png|demos]]
 
