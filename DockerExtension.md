@@ -1,6 +1,6 @@
 ## Docker Blockly Automation Extension
 
-[[/imgs/logoBADocker.png|logo]]
+[[/imgs/logoBADockerSmall.png|logo]]
 
 
 ## Fast use 
