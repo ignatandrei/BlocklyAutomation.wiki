@@ -1,11 +1,12 @@
 # What it does
 NETCore2Blockly generates [Blockly](https://developers.google.com/blockly) blocks for each of your controller actions. 
 
+
 *Demo* at https://netcoreblockly.herokuapp.com/ 
 
 *Demo* Video at https://www.youtube.com/watch?v=GptkNWjmCzk
 
-NuGet https://www.nuget.org/packages/NetCore2Blockly/
+NuGet https://www.nuget.org/packages/NetCore2Blockly  ![Nuget](https://img.shields.io/nuget/dt/NetCore2Blockly)
 
 
 # How to install NETCore2Blockly in a .NET Core 6  WebAPI / MVC application in 2 steps + run application

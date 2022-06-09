@@ -6,7 +6,7 @@ NETCore2Blockly generates [Blockly](https://developers.google.com/blockly) block
 
 *Demo* Video at https://www.youtube.com/watch?v=GptkNWjmCzk
 
-Npm: https://www.npmjs.com/package/node2-blockly
+Npm: https://www.npmjs.com/package/node2-blockly  ![npm](https://img.shields.io/npm/v/node2-blockly)
 
 # How to use
 
