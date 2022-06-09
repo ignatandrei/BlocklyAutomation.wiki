@@ -1,10 +1,10 @@
 # Welcome to the BlocklyAutomation wiki!
 
 
-## [NetCore](HttpAPI/netcore.md) 
+## [NetCore](https://github.com/ignatandrei/BlocklyAutomation/wiki/netcore) 
 
 
-## [Node](HttpAPI/node.md)
+## [Node](https://github.com/ignatandrei/BlocklyAutomation/wiki/node)
 
 
-## [Java](HttpAPI/java.md) 
+## [Java](https://github.com/ignatandrei/BlocklyAutomation/wiki/java) 
