@@ -6,6 +6,7 @@
 
 ## [Node](https://github.com/ignatandrei/BlocklyAutomation/wiki/node)
 
+## [PHP](https://github.com/ignatandrei/BlocklyAutomation/wiki/php)
 
 ## [Java](https://github.com/ignatandrei/BlocklyAutomation/wiki/java) 
 
