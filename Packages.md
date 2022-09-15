@@ -29,7 +29,7 @@ Depending on a lanaguage, add a swagger generator for the above operations
 
 ## Create a package
 
-Create a package that register  a route, /BlocklyAutomation, that will serve, by default , /BlocklyAutomation/index.html and the other css/javascript/assets that can be found at https://github.com/ignatandrei/BlocklyAutomation/tree/main/docs 
+Create a package that register  a route, /BlocklyAutomation, that will serve, by default , /BlocklyAutomation/index.html and the other css/javascript/assets that can be found at https://github.com/ignatandrei/BlocklyAutomation/tree/main/docs  from the package.  But , if they are found on the HDD on the specified route, please be sure to serve those.
 
 ## Reference the package
 
