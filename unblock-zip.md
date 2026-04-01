@@ -1,0 +1,1 @@
+<img width="850" height="6008" alt="www bing com_search_q=accent-colorauto cvid=e4f18e3fc7194bf1856623ebbc666e14 gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOTIICAEQ6QcY_FWoAgCwAgA FORM=ANAB01 PC=U531" src="https://github.com/user-attachments/assets/ec40413c-b45a-44bc-bd37-4942b81fce36" />
